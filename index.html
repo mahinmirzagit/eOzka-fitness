@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eOzka Fitness | Bespoke Athletic Facility & Performance Management</title>
+    <meta name="description" content="Welcome to eOzka Fitness, the ultimate premium B2B athletic facility. Experience elite biomechanics, uncrowded zones, and high-precision performance coaching.">
+    <!-- Google Fonts: Inter for UI & Outfit for Luxury Headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font-Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="#home" class="logo-link">eOzka <span class="logo-accent">Fitness</span></a>
+            </div>
+            
+            <nav class="nav-tabs">
+                <button class="nav-tab-btn active" data-tab="home" id="nav-btn-home">Home</button>
+                <button class="nav-tab-btn" data-tab="gallery" id="nav-btn-gallery">Gallery</button>
+                <button class="nav-tab-btn" data-tab="trainers" id="nav-btn-trainers">Trainers</button>
+                <button class="nav-tab-btn" data-tab="reviews" id="nav-btn-reviews">Reviews</button>
+                <button class="nav-tab-btn" data-tab="contact" id="nav-btn-contact">Contact Us</button>
+            </nav>
+
+            <div class="portal-cta">
+                <button class="btn-portal" id="portal-access-btn">Portal Access</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dynamic Viewport Content Panels -->
+    <main id="app-viewport">
+
+        <!-- Panel 1: Home View (Active by Default) -->
+        <section id="tab-panel-home" class="viewport-panel active" aria-labelledby="nav-btn-home">
+            
+            <!-- Hero Block -->
+            <div class="hero-block" style="background-image: linear-gradient(180deg, rgba(18,16,14,0.4) 0%, rgba(18,16,14,0.95) 100%), url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1600&auto=format&fit=crop');">
+                <div class="hero-content">
+                    <div class="capacity-badge">
+                        <span class="pulse-indicator"></span>
+                        <span class="capacity-text">42 Athletes Training Live</span>
+                    </div>
+                    <h1 class="hero-title">Built for Performance.<br>Managed with Precision.</h1>
+                    <p class="hero-subtitle">An architectural masterpiece engineered for elite B2B professionals, dedicated trainers, and elite performers.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary tab-trigger" data-target="contact">Schedule Tour</button>
+                        <button class="btn btn-outline tab-trigger" data-target="gallery">Explore Facility</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Us Block -->
+            <div class="about-block container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <span class="section-label">Founding Philosophy</span>
+                        <h2 class="section-heading">Architected for Ultimate Performance</h2>
+                        <p class="about-paragraph">eOzka Fitness was conceived as an antidote to commercial, over-crowded gym spaces. We design highly tailored environments where elite B2B entities, wellness managers, and executive athletes can push physical limits in pristine, low-occupancy sanctuaries.</p>
+                        <p class="about-paragraph">Every square foot of our training floor matches advanced human mechanics. We balance state-of-the-art equipment arrays with a dedicated medical-grade recovery lounge to provide a seamless, holistic coaching cycle.</p>
+                    </div>
+                    <div class="about-image-wrapper">
+                        <img class="about-image" src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1200&auto=format&fit=crop" alt="eOzka Training Floor">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Us Block -->
+            <div class="why-block">
+                <div class="container">
+                    <div class="text-center-wrapper">
+                        <span class="section-label">Unrivaled Standards</span>
+                        <h2 class="section-heading text-center">Why Elite Entities Choose eOzka</h2>
+                    </div>
+                    <div class="why-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon-wrapper">
+                                <i class="fa-solid fa-gauge-high feature-icon"></i>
+                            </div>
+                            <h3 class="feature-title">Custom Biomechanics</h3>
+                            <p class="feature-desc">All training equipment undergoes custom structural tuning. Biomechanical angles are precisely aligned to human muscle loading curves, decreasing stress on joints while accelerating adaptation.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon-wrapper">
+                                <i class="fa-solid fa-user-shield feature-icon"></i>
+                            </div>
+                            <h3 class="feature-title">Elite Coaching Stack</h3>
+                            <p class="feature-desc">Work with coaches holding advanced degrees in kinesiology and athletic preparation. Our staff represents a highly coordinated, integrated scientific team dedicated to physical progress.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon-wrapper">
+                                <i class="fa-solid fa-users-slash feature-icon"></i>
+                            </div>
+                            <h3 class="feature-title">Uncrowded Training Zones</h3>
+                            <p class="feature-desc">We strictly limit membership caps and enforce real-time capacity management to ensure you never wait for space, equipment, or service, fostering focused concentration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Member Benefits Block -->
+            <div class="benefits-block">
+                <div class="container">
+                    <div class="benefits-split">
+                        <div class="benefits-media-pane" style="background-image: linear-gradient(0deg, rgba(18,16,14,0.85) 0%, rgba(18,16,14,0.1) 100%), url('https://images.unsplash.com/photo-1545205597-3d9d02c29597?q=80&w=1000&auto=format&fit=crop');">
+                            <div class="benefits-label-overlay">
+                                <h3>Integrated Performance & Recovery System</h3>
+                            </div>
+                        </div>
+                        <div class="benefits-text-pane">
+                            <span class="section-label">Exclusive Inclusions</span>
+                            <h2 class="section-heading">Bespoke Athletic Ecosystem</h2>
+                            <ul class="benefits-list">
+                                <li class="benefit-item">
+                                    <div class="benefit-icon-box">
+                                        <i class="fa-solid fa-spa"></i>
+                                    </div>
+                                    <div class="benefit-details">
+                                        <h4>Private Hyperbaric & Cryo Chambers</h4>
+                                        <p>Accelerate tissue recovery and reduce system inflammation post-training with cold-exposure and oxygen systems.</p>
+                                    </div>
+                                </li>
+                                <li class="benefit-item">
+                                    <div class="benefit-icon-box">
+                                        <i class="fa-solid fa-chart-line"></i>
+                                    </div>
+                                    <div class="benefit-details">
+                                        <h4>Biometric Data Synchronization</h4>
+                                        <p>Integrate wearable metrics and training diaries directly into the eOzka Core Platform to track metabolic load and recovery state.</p>
+                                    </div>
+                                </li>
+                                <li class="benefit-item">
+                                    <div class="benefit-icon-box">
+                                        <i class="fa-solid fa-wine-glass"></i>
+                                    </div>
+                                    <div class="benefit-details">
+                                        <h4>Custom Fueling & Infusion Bar</h4>
+                                        <p>Access high-purity nutritional components, customized amino arrays, and electrolyte formulas tailored to daily biometric telemetry.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Panel 2: Gallery View -->
+        <section id="tab-panel-gallery" class="viewport-panel" aria-labelledby="nav-btn-gallery">
+            <div class="container">
+                <div class="text-center-wrapper">
+                    <span class="section-label">The Sanctuary</span>
+                    <h2 class="section-heading text-center">Bespoke Facility Spaces</h2>
+                    <p class="section-subheading text-center">Step inside our highly structured, premium spaces designed to support cognitive focus and elite physiological output.</p>
+                </div>
+
+                <div class="gallery-masonry">
+                    <!-- Gallery Item 1 -->
+                    <div class="gallery-card size-tall">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop" alt="Strength Training Zone">
+                        <div class="gallery-hover-mask">
+                            <div class="gallery-caption">
+                                <span class="gallery-tag">#StrengthZone</span>
+                                <h4>Main Free Weight Arena</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 2 -->
+                    <div class="gallery-card size-wide">
+                        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop" alt="Premium Biomechanical Rigs">
+                        <div class="gallery-hover-mask">
+                            <div class="gallery-caption">
+                                <span class="gallery-tag">#CustomBiomechanics</span>
+                                <h4>Structural Machines Layout</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 3 -->
+                    <div class="gallery-card size-standard">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop" alt="Performance Coaching Lab">
+                        <div class="gallery-hover-mask">
+                            <div class="gallery-caption">
+                                <span class="gallery-tag">#EliteCoaching</span>
+                                <h4>Assessment & Diagnostic Room</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 4 -->
+                    <div class="gallery-card size-tall">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop" alt="Cardio & Metabolic Deck">
+                        <div class="gallery-hover-mask">
+                            <div class="gallery-caption">
+                                <span class="gallery-tag">#CardioDeck</span>
+                                <h4>Metabolic Performance Center</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 5 -->
+                    <div class="gallery-card size-standard">
+                        <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=800&auto=format&fit=crop" alt="Athletic Recovery Spa">
+                        <div class="gallery-hover-mask">
+                            <div class="gallery-caption">
+                                <span class="gallery-tag">#RecoverySpa</span>
+                                <h4>Cryo & Hydrotherapy Pools</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Gallery Item 6 -->
+                    <div class="gallery-card size-wide">
+                        <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=800&auto=format&fit=crop" alt="Mindset & Meditation Lounge">
+                        <div class="gallery-hover-mask">
+                            <div class="gallery-caption">
+                                <span class="gallery-tag">#MindsetZone</span>
+                                <h4>Dedicated Executive Lounge</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 3: Trainers & Achievements View -->
+        <section id="tab-panel-trainers" class="viewport-panel" aria-labelledby="nav-btn-trainers">
+            <div class="container">
+                <div class="text-center-wrapper">
+                    <span class="section-label">The Brain Trust</span>
+                    <h2 class="section-heading text-center">Elite Human Performance Stack</h2>
+                    <p class="section-subheading text-center">Our guides are not just trainers—they are accredited exercise scientists, biochemists, and athletic developers.</p>
+                </div>
+
+                <div class="trainers-grid">
+                    <!-- Trainer Card 1 -->
+                    <div class="trainer-card">
+                        <div class="trainer-image-container">
+                            <img class="trainer-image" src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?q=80&w=600&auto=format&fit=crop" alt="Coach Sarah Jenkins">
+                        </div>
+                        <div class="trainer-info">
+                            <h3 class="trainer-name">Dr. Sarah Jenkins</h3>
+                            <span class="trainer-title">Head of Athletic Biomechanics</span>
+                            
+                            <ul class="trainer-credentials">
+                                <li>Ph.D. in Kinesiology & Human Performance</li>
+                                <li>Former Olympic Weightlifting Coach</li>
+                                <li>Specialist in Neuromuscular Rehabilitation</li>
+                            </ul>
+                            
+                            <div class="trainer-socials">
+                                <a href="https://instagram.com" target="_blank" aria-label="Sarah Jenkins Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://linkedin.com" target="_blank" aria-label="Sarah Jenkins LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trainer Card 2 -->
+                    <div class="trainer-card">
+                        <div class="trainer-image-container">
+                            <img class="trainer-image" src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&auto=format&fit=crop" alt="Coach Marcus Sterling">
+                        </div>
+                        <div class="trainer-info">
+                            <h3 class="trainer-name">Marcus Sterling</h3>
+                            <span class="trainer-title">Director of Metabolic Conditioning</span>
+                            
+                            <ul class="trainer-credentials">
+                                <li>M.S. in Applied Physiology</li>
+                                <li>Certified Strength & Conditioning Specialist (CSCS)</li>
+                                <li>12+ Years Coaching Professional Athletes (NFL/NBA)</li>
+                            </ul>
+                            
+                            <div class="trainer-socials">
+                                <a href="https://instagram.com" target="_blank" aria-label="Marcus Sterling Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://linkedin.com" target="_blank" aria-label="Marcus Sterling LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trainer Card 3 -->
+                    <div class="trainer-card">
+                        <div class="trainer-image-container">
+                            <img class="trainer-image" src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=600&auto=format&fit=crop" alt="Coach Elena Rostova">
+                        </div>
+                        <div class="trainer-info">
+                            <h3 class="trainer-name">Elena Rostova</h3>
+                            <span class="trainer-title">Chief of Athlete Regeneration</span>
+                            
+                            <ul class="trainer-credentials">
+                                <li>B.S. in Sports Science & Restorative Medicine</li>
+                                <li>Accredited Dry Needling & Fascial Mobility Therapist</li>
+                                <li>Lead Consultant for B2B Corporate Wellness Systems</li>
+                            </ul>
+                            
+                            <div class="trainer-socials">
+                                <a href="https://instagram.com" target="_blank" aria-label="Elena Rostova Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://linkedin.com" target="_blank" aria-label="Elena Rostova LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 4: Community Reviews Engine View -->
+        <section id="tab-panel-reviews" class="viewport-panel" aria-labelledby="nav-btn-reviews">
+            <div class="container">
+                <div class="text-center-wrapper">
+                    <span class="section-label">Performance Ledger</span>
+                    <h2 class="section-heading text-center">Community Proof</h2>
+                    <p class="section-subheading text-center">Verifiable assessments from B2B partners, wellness coordinators, and dedicated members.</p>
+                </div>
+
+                <div class="reviews-split-grid">
+                    <!-- Left: Input Form Column -->
+                    <div class="reviews-input-column">
+                        <div class="reviews-card-container">
+                            <h3>Share Your Experience</h3>
+                            <p class="form-instructions">Provide an assessment of your facility access, coaching experience, or corporate system integration.</p>
+                            
+                            <form id="review-submit-form" class="review-form">
+                                <div class="input-group">
+                                    <input type="text" id="review-name" name="name" class="form-input" autocomplete="name">
+                                    <label for="review-name" class="floating-label">Full Name</label>
+                                </div>
+
+                                <div class="input-group">
+                                    <textarea id="review-comment" name="comment" class="form-input text-area" required></textarea>
+                                    <label for="review-comment" class="floating-label">Your Assessment</label>
+                                </div>
+
+                                <div class="checkbox-wrapper">
+                                    <label class="custom-checkbox">
+                                        <input type="checkbox" id="review-anonymous" name="anonymous">
+                                        <span class="checkbox-box"></span>
+                                        <span class="checkbox-text">Post anonymously</span>
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-full">Submit Assessment</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Right: Feed Column -->
+                    <div class="reviews-feed-column">
+                        <div class="feed-header">
+                            <h3>Verifiable Live Assessments</h3>
+                            <span class="feed-badge"><span class="pulse-indicator"></span> Live Feed</span>
+                        </div>
+                        
+                        <div id="reviews-feed" class="reviews-feed-stack">
+                            <!-- Review cards injected dynamically here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 5: Contact Us View -->
+        <section id="tab-panel-contact" class="viewport-panel" aria-labelledby="nav-btn-contact">
+            <div class="container">
+                <div class="text-center-wrapper">
+                    <span class="section-label">Initiate Contact</span>
+                    <h2 class="section-heading text-center">Consultation & Tours</h2>
+                    <p class="section-subheading text-center">Reach our corporate accounts desk or schedule a private architectural tour of our facility.</p>
+                </div>
+
+                <div class="contact-split-grid">
+                    <!-- Left Column: Form -->
+                    <div class="contact-form-column">
+                        <div class="contact-form-card">
+                            <h3>Inquiry Form</h3>
+                            
+                            <form id="contact-inquiry-form" class="contact-form">
+                                <div class="input-group">
+                                    <input type="text" id="contact-name" name="name" class="form-input" required autocomplete="name">
+                                    <label for="contact-name" class="floating-label">Full Name</label>
+                                </div>
+
+                                <div class="input-group">
+                                    <input type="email" id="contact-email" name="email" class="form-input" required autocomplete="email">
+                                    <label for="contact-email" class="floating-label">Email Address</label>
+                                </div>
+
+                                <div class="input-group">
+                                    <input type="tel" id="contact-phone" name="phone" class="form-input" required autocomplete="tel">
+                                    <label for="contact-phone" class="floating-label">Phone Number</label>
+                                </div>
+
+                                <div class="input-group">
+                                    <textarea id="contact-message" name="message" class="form-input text-area" required></textarea>
+                                    <label for="contact-message" class="floating-label">Message / Scheduling Request</label>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-full">Request Connection</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Info Directory -->
+                    <div class="contact-info-column">
+                        <div class="info-card">
+                            <h3>Corporate Operations Desk</h3>
+                            
+                            <ul class="directory-list">
+                                <li class="directory-item">
+                                    <div class="directory-icon-box">
+                                        <i class="fa-solid fa-map-location-dot"></i>
+                                    </div>
+                                    <div class="directory-details">
+                                        <h4>Address</h4>
+                                        <p class="directory-text">8400 Obsidian Way, Suite 400<br>Central District, CD 90012</p>
+                                    </div>
+                                </li>
+                                <li class="directory-item">
+                                    <div class="directory-icon-box">
+                                        <i class="fa-solid fa-phone-volume"></i>
+                                    </div>
+                                    <div class="directory-details">
+                                        <h4>Direct Operations Line</h4>
+                                        <p class="directory-text"><a href="tel:+18005553075" class="contact-link">+1 (800) 555-3075</a></p>
+                                    </div>
+                                </li>
+                                <li class="directory-item">
+                                    <div class="directory-icon-box">
+                                        <i class="fa-solid fa-envelope-open-text"></i>
+                                    </div>
+                                    <div class="directory-details">
+                                        <h4>Corporate Inquiries</h4>
+                                        <p class="directory-text"><a href="mailto:ops@eozka.fit" class="contact-link">ops@eozka.fit</a></p>
+                                    </div>
+                                </li>
+                            </ul>
+
+                            <div class="directory-socials-block">
+                                <h4>Public Broadcast Channels</h4>
+                                <div class="socials-row">
+                                    <a href="https://instagram.com" target="_blank" aria-label="eOzka Instagram" class="social-circle-link"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="https://linkedin.com" target="_blank" aria-label="eOzka LinkedIn" class="social-circle-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="https://youtube.com" target="_blank" aria-label="eOzka YouTube" class="social-circle-link"><i class="fa-brands fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Persistent Global Footer -->
+    <footer class="global-footer">
+        <div class="footer-grid container">
+            <!-- Zone 1: Brand Summary -->
+            <div class="footer-zone brand-zone">
+                <span class="footer-logo">eOzka <span class="logo-accent">Fitness</span></span>
+                <p class="brand-desc">eOzka Fitness is a premium human performance brand within the eOzka core software ecosystem, focusing on architectural training spaces, bespoke biomechanics, and biometric data infrastructure for corporate wellness partners and dedicated athletes.</p>
+            </div>
+            
+            <!-- Zone 2: Operating Hours -->
+            <div class="footer-zone hours-zone">
+                <h4>Facility Availability</h4>
+                <table class="hours-table">
+                    <tbody>
+                        <tr>
+                            <td>Monday – Friday</td>
+                            <td>04:00 – 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>06:00 – 21:00</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>08:00 – 18:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <span class="table-footnote">* Biometric card key access matches availability rules.</span>
+            </div>
+
+            <!-- Zone 3: Navigation Links -->
+            <div class="footer-zone links-zone">
+                <h4>Quick Resources</h4>
+                <ul class="footer-links-list">
+                    <li><button class="footer-tab-trigger" data-target="home">Home Portal</button></li>
+                    <li><button class="footer-tab-trigger" data-target="gallery">Spaces Gallery</button></li>
+                    <li><button class="footer-tab-trigger" data-target="trainers">Coaching Directory</button></li>
+                    <li><button class="footer-tab-trigger" data-target="reviews">Verifiable Feedback</button></li>
+                    <li><button class="footer-tab-trigger" data-target="contact">Book Consultation</button></li>
+                </ul>
+            </div>
+
+            <!-- Zone 4: Legal & Attribution -->
+            <div class="footer-zone legal-zone">
+                <h4>Legal & System Status</h4>
+                <p class="copyright-text">&copy; 2026 eOzka Fitness Inc. All global B2B rights reserved.</p>
+                <p class="copyright-sub">Terms of Access &bull; Privacy Protocol &bull; API Agreement</p>
+                <div class="ecosystem-badge">
+                    <i class="fa-solid fa-cubes-stacked badge-icon"></i>
+                    <span>Powered by eOzka Core Platform Engineering</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+</body>
+</html>
