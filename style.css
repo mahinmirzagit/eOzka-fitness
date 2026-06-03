@@ -1,6 +1,27 @@
 /* eOzka Fitness - Global Stylesheet & Design System */
 
 :root {
+    --bg-dark: #000000;
+    --bg-card: #262626;
+    --bg-card-glass: rgba(28, 24, 21, 0.7);
+    --accent: #dfc638;
+    --accent-hover: #e0ca49;
+    --accent-glow: rgba(210, 202, 95, 0.25);
+    --text-main: #ffffff;
+    --text-muted: #a1a1a1;
+    --border: rgba(0, 0, 0, 0.2);
+    --border-light: rgba(0, 0, 0, 0.05);
+    --bg-snippet: #171717;
+    --bg-footer: #0f0f0f;
+    --input-bg: rgba(20, 20, 20, 0.5);
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    
+    /* Layout Tokens */
+    --container-max: 1200px;
+    --header-height: 80px;
+}
+/* 
+:root {
     --bg-dark: #12100e;
     --bg-card: #1c1815;
     --bg-card-glass: rgba(28, 24, 21, 0.7);
@@ -16,10 +37,11 @@
     --input-bg: rgba(18, 16, 14, 0.5);
     --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
     
-    /* Layout Tokens */
+    
     --container-max: 1200px;
     --header-height: 80px;
-}
+} 
+*/
 
 /* Global Reset & Base */
 *, *::before, *::after {
@@ -99,16 +121,6 @@ button {
 .text-center-wrapper {
     text-align: center;
     margin-bottom: 48px;
-}
-
-.section-label {
-    display: inline-block;
-    color: var(--accent);
-    text-transform: uppercase;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.15em;
-    margin-bottom: 12px;
 }
 
 .section-heading {
@@ -244,7 +256,7 @@ button {
     transform: scaleX(1);
 }
 
-.btn-portal {
+.btn-join {
     padding: 10px 20px;
     border: 1px solid var(--accent);
     border-radius: 4px;
@@ -256,7 +268,7 @@ button {
     transition: var(--transition-smooth);
 }
 
-.btn-portal:hover {
+.btn-join:hover {
     transform: scale(1.03);
     background-color: var(--accent);
     color: var(--bg-dark);
@@ -308,56 +320,10 @@ button {
     margin: 0 auto;
     padding: 0 24px;
     width: 100%;
-}
-
-.capacity-badge {
-    display: inline-flex;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 8px;
-    background-color: rgba(18, 16, 14, 0.7);
-    border: 1px solid var(--border);
-    padding: 6px 14px;
-    border-radius: 20px;
-    margin-bottom: 24px;
-}
-
-.pulse-indicator {
-    width: 8px;
-    height: 8px;
-    background-color: var(--accent);
-    border-radius: 50%;
-    display: inline-block;
-    position: relative;
-}
-
-.pulse-indicator::after {
-    content: '';
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    background-color: var(--accent);
-    border-radius: 50%;
-    animation: pulseGlow 2s infinite ease-in-out;
-}
-
-@keyframes pulseGlow {
-    0% {
-        transform: scale(1);
-        opacity: 0.8;
-    }
-    100% {
-        transform: scale(2.5);
-        opacity: 0;
-    }
-}
-
-.capacity-text {
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--text-main);
-    letter-spacing: 0.02em;
+    justify-content: center;
 }
 
 .hero-title {
@@ -372,7 +338,7 @@ button {
 .hero-subtitle {
     font-size: clamp(16px, 2vw, 19px);
     color: var(--text-muted);
-    max-width: 600px;
+    max-width: 650px;
     margin-bottom: 40px;
     font-weight: 300;
 }
@@ -1226,6 +1192,7 @@ button {
     padding: 12px 16px;
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 12px;
     font-size: 11px;
     color: var(--text-muted);
@@ -1275,7 +1242,7 @@ button {
         font-size: 20px;
     }
     
-    .btn-portal {
+    .btn-join {
         padding: 8px 14px;
         font-size: 11px;
     }
